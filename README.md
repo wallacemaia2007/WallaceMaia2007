@@ -1,7 +1,9 @@
+<a href="https://piano-portfolio-three.vercel.app/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/header-dark.svg">
-  <img src="./assets/piano/header-light.svg" alt="Wallace Maia — Software Developer and Pianist" width="100%">
+  <img src="./assets/piano/header-light.svg" alt="Wallace Maia — Full Stack Developer. Open my interactive piano portfolio." width="100%">
 </picture>
+</a>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wallacemaia-dev/">LinkedIn</a> &nbsp;·&nbsp;
@@ -9,7 +11,10 @@
   Minas Gerais, Brazil
 </p>
 
-## A little about me
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/story-dark.svg">
+  <img src="./assets/piano/story-light.svg" alt="My Story — About me" width="100%">
+</picture>
 
 I'm Wallace, a software developer and Information Systems student at the **Federal University of Uberlândia (UFU)**.
 
