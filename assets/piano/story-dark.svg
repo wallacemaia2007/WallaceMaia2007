@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="223" viewBox="0 0 960 223" role="img" aria-labelledby="title desc">
+<title id="title">My Story — About me</title><desc id="desc">An editorial chapter opening with large serif typography, inspired by Wallace's portfolio.</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<rect width="960" height="223" fill="#1C1A17"/>
+<text x="480" y="146" text-anchor="middle" font-family="Georgia,Times New Roman,serif" font-size="166" letter-spacing="-5.5" fill="#F4EEE2">My Story</text>
+<text x="38" y="199" font-family="Arial,Helvetica,sans-serif" font-size="19" fill="#F4EEE2">About me</text>
+<g stroke="#C9A879" stroke-width=".8" fill="none" opacity=".6"><path d="M867 185H922"/><path d="M867 187.5H922"/><path d="M867 190H922"/><path d="M867 192.5H922"/><path d="M867 195H922"/></g>
+<g class="motion" fill="#C9A879" opacity="0"><animateMotion path="M871 190H917" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.18;.82;1" dur="4s" repeatCount="indefinite"/><ellipse rx="4.2" ry="3.1" transform="rotate(-16)"/><path d="M3 -1v-10" stroke="#C9A879" stroke-width="1.1"/></g>
+</svg>
