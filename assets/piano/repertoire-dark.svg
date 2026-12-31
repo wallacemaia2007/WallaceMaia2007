@@ -1,8 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" aria-labelledby="title desc">
 <title id="title">Technical repertoire</title><desc id="desc">Four cards with Wallace's core technology groups: Backend, Frontend, Data, and Cloud and tooling.</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
 <g transform="translate(10 10)">
 <rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
 <path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<g class="motion" opacity="0" fill="#D5B584" stroke="#D5B584" stroke-width="1.3">
+<animateMotion path="M24 132 H432" dur="5.6s" begin="0.00s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.12;.82;1" dur="5.6s" begin="0.00s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="0" rx="5" ry="3.6" transform="rotate(-16)" stroke="none"/><path d="M4 -1v-13" fill="none" stroke-linecap="round"/>
+</g>
+<rect class="motion" x="1.5" y="1.5" width="457" height="151" rx="11.5" fill="none" stroke="#D5B584" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;.58;0;0" keyTimes="0;.16;.47;1" dur="5.6s" begin="0.00s" repeatCount="indefinite"/></rect>
 <circle cx="424" cy="32" r="17" fill="#332E27"/>
 <text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">01</text>
 <text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Backend</text>
@@ -12,6 +19,12 @@
 </g><g transform="translate(490 10)">
 <rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
 <path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<g class="motion" opacity="0" fill="#D5B584" stroke="#D5B584" stroke-width="1.3">
+<animateMotion path="M24 132 H432" dur="5.6s" begin="0.65s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.12;.82;1" dur="5.6s" begin="0.65s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="0" rx="5" ry="3.6" transform="rotate(-16)" stroke="none"/><path d="M4 -1v-13" fill="none" stroke-linecap="round"/>
+</g>
+<rect class="motion" x="1.5" y="1.5" width="457" height="151" rx="11.5" fill="none" stroke="#D5B584" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;.58;0;0" keyTimes="0;.16;.47;1" dur="5.6s" begin="0.65s" repeatCount="indefinite"/></rect>
 <circle cx="424" cy="32" r="17" fill="#332E27"/>
 <text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">02</text>
 <text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Frontend</text>
@@ -21,6 +34,12 @@
 </g><g transform="translate(10 174)">
 <rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
 <path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<g class="motion" opacity="0" fill="#D5B584" stroke="#D5B584" stroke-width="1.3">
+<animateMotion path="M24 132 H432" dur="5.6s" begin="1.30s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.12;.82;1" dur="5.6s" begin="1.30s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="0" rx="5" ry="3.6" transform="rotate(-16)" stroke="none"/><path d="M4 -1v-13" fill="none" stroke-linecap="round"/>
+</g>
+<rect class="motion" x="1.5" y="1.5" width="457" height="151" rx="11.5" fill="none" stroke="#D5B584" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;.58;0;0" keyTimes="0;.16;.47;1" dur="5.6s" begin="1.30s" repeatCount="indefinite"/></rect>
 <circle cx="424" cy="32" r="17" fill="#332E27"/>
 <text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">03</text>
 <text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Data</text>
@@ -30,6 +49,12 @@
 </g><g transform="translate(490 174)">
 <rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
 <path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<g class="motion" opacity="0" fill="#D5B584" stroke="#D5B584" stroke-width="1.3">
+<animateMotion path="M24 132 H432" dur="5.6s" begin="1.95s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;.85;.85;0" keyTimes="0;.12;.82;1" dur="5.6s" begin="1.95s" repeatCount="indefinite"/>
+<ellipse cx="0" cy="0" rx="5" ry="3.6" transform="rotate(-16)" stroke="none"/><path d="M4 -1v-13" fill="none" stroke-linecap="round"/>
+</g>
+<rect class="motion" x="1.5" y="1.5" width="457" height="151" rx="11.5" fill="none" stroke="#D5B584" stroke-width="1.6" opacity="0"><animate attributeName="opacity" values="0;.58;0;0" keyTimes="0;.16;.47;1" dur="5.6s" begin="1.95s" repeatCount="indefinite"/></rect>
 <circle cx="424" cy="32" r="17" fill="#332E27"/>
 <text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">04</text>
 <text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Cloud &amp; tooling</text>
