@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="173" height="38" viewBox="0 0 173 38" role="img" aria-labelledby="label">
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="40" viewBox="0 0 154 40" role="img" aria-labelledby="label">
 <title id="label">Personal portfolio</title>
-<rect x=".75" y=".75" width="171.5" height="36.5" rx="4" fill="#E8E0D0" stroke="#AA8D62" stroke-width="1.5"/>
-<text x="14" y="24" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#211E19">Personal portfolio</text>
-<path d="M148 23l10-10 M150 13h8v8" stroke="#765B37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="1" y="1" width="152" height="38" rx="3" fill="#E8E0D0" stroke="#AA8D62" stroke-width="1.5"/>
+<text x="77" y="20" text-anchor="middle" dominant-baseline="central" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#211E19">Personal portfolio</text>
 </svg>
