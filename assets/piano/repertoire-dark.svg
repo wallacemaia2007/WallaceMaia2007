@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" aria-labelledby="title desc">
+<title id="title">Technical repertoire</title><desc id="desc">Four cards with Wallace's core technology groups: Backend, Frontend, Data, and Cloud and tooling.</desc>
+<g transform="translate(10 10)">
+<rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
+<path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<circle cx="424" cy="32" r="17" fill="#332E27"/>
+<text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">01</text>
+<text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Backend</text>
+<text x="24" y="82" fill="#F7F1E5" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold">Java · Spring Boot</text>
+<text x="24" y="108" fill="#C7BDAF" font-family="Arial,Helvetica,sans-serif" font-size="18">REST APIs · Security · JPA</text>
+<g transform="translate(414 102)" fill="none" stroke="#D5B584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 -10h36v20h-36z M-12 -4h2m4 0h15 M-12 4h2m4 0h12"/></g>
+</g><g transform="translate(490 10)">
+<rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
+<path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<circle cx="424" cy="32" r="17" fill="#332E27"/>
+<text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">02</text>
+<text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Frontend</text>
+<text x="24" y="82" fill="#F7F1E5" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold">Angular · TypeScript</text>
+<text x="24" y="108" fill="#C7BDAF" font-family="Arial,Helvetica,sans-serif" font-size="18">React · Next.js · RxJS</text>
+<g transform="translate(414 102)" fill="none" stroke="#D5B584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-18" y="-13" width="36" height="26" rx="3"/><path d="M-18 -6h36 M-8 -1l-5 4 5 4 M8 -1l5 4-5 4"/></g>
+</g><g transform="translate(10 174)">
+<rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
+<path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<circle cx="424" cy="32" r="17" fill="#332E27"/>
+<text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">03</text>
+<text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Data</text>
+<text x="24" y="82" fill="#F7F1E5" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold">PostgreSQL · MySQL</text>
+<text x="24" y="108" fill="#C7BDAF" font-family="Arial,Helvetica,sans-serif" font-size="18">MongoDB · data modeling</text>
+<g transform="translate(414 102)" fill="none" stroke="#D5B584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="-11" rx="16" ry="6"/><path d="M-16 -11v22c0 8 32 8 32 0v-22 M-16 0c0 8 32 8 32 0"/></g>
+</g><g transform="translate(490 174)">
+<rect x=".5" y=".5" width="459" height="153" rx="12" fill="#211F1B" stroke="#39352E"/>
+<path d="M20 116H440 M20 124H440 M20 132H440 M20 140H440" stroke="#D5B584" stroke-width=".6" opacity=".19"/>
+<circle cx="424" cy="32" r="17" fill="#332E27"/>
+<text x="424" y="37" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="bold" fill="#D5B584">04</text>
+<text x="23" y="43" fill="#F7F1E5" font-family="Georgia,Times New Roman,serif" font-size="30">Cloud &amp; tooling</text>
+<text x="24" y="82" fill="#F7F1E5" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="bold">Docker · AWS</text>
+<text x="24" y="108" fill="#C7BDAF" font-family="Arial,Helvetica,sans-serif" font-size="18">Git · CI/CD · Linux</text>
+<g transform="translate(414 102)" fill="none" stroke="#D5B584" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 11h23a9 9 0 0 0 0-18 14 14 0 0 0-25-1 10 10 0 0 0 2 19z"/><path d="M0 5V-5m-5 5 5-5 5 5"/></g>
+</g>
+</svg>
