@@ -6,11 +6,11 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wallacemaia-dev/" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-linkedin.svg" alt="LinkedIn" width="116" height="38"></a>
-  &nbsp;
-  <a href="https://port.maiawall.com" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-portfolio.svg" alt="Personal portfolio" width="173" height="38"></a>
+  <a href="https://www.linkedin.com/in/wallacemaia-dev/" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-linkedin.svg" alt="LinkedIn" width="154" height="40"></a>&nbsp;&nbsp;
+  <a href="https://port.maiawall.com" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-portfolio.svg" alt="Personal portfolio" width="154" height="40"></a>
+  <br>
+  Uberlândia, MG, Brazil
 </p>
-<p align="center"><sub>Uberlândia, MG, Brazil</sub></p>
 
 <details>
 <summary>Read my portfolio in text</summary>
