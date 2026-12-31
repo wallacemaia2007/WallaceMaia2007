@@ -9,6 +9,8 @@ on:
     paths:
       - 'scripts/piano_activity.py'
       - 'scripts/piano_stats.py'
+      - 'scripts/piano_portfolio.py'
+      - 'assets/piano/introduction-*.svg'
       - '.github/workflows/piano-activity.yml'
 
 permissions:
@@ -31,11 +33,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/piano_stats.py --username "${{ github.repository_owner }}"
+      - name: Compose the continuous portfolio
+        run: python3 scripts/piano_portfolio.py
       - name: Publish updated SVGs
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/piano/activity-light.svg assets/piano/activity-dark.svg
+          git add assets/piano/portfolio-light.svg assets/piano/portfolio-dark.svg
           if test -f assets/piano/stats-light.svg && test -f assets/piano/stats-dark.svg; then
             git add assets/piano/stats-light.svg assets/piano/stats-dark.svg
           fi
