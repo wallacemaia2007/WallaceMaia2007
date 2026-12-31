@@ -1,7 +1,7 @@
 <a href="https://piano-portfolio-three.vercel.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/header-dark.svg">
-  <img src="./assets/piano/header-light.svg" alt="Wallace Maia — Full Stack Developer. Open my interactive piano portfolio." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/introduction-dark.svg">
+  <img src="./assets/piano/introduction-light.svg" alt="Wallace Maia — Full Stack Developer. My Story — About me. I'm Wallace, a software developer and Information Systems student at the Federal University of Uberlândia (UFU). I started programming at 17, with Java. Since then, I've worked across frontend and backend development, from interfaces and APIs to data modeling, architecture and deployment. My main stack is Java, Spring Boot, Angular and TypeScript. I've also been playing the piano for over 12 years. Music and programming are two things I keep coming back to: both reward curiosity, practice and attention to detail. Click to open the interactive piano portfolio." width="100%">
 </picture>
 </a>
 
@@ -11,10 +11,8 @@
   Minas Gerais, Brazil
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/story-dark.svg">
-  <img src="./assets/piano/story-light.svg" alt="My Story — About me" width="100%">
-</picture>
+<details>
+<summary>About me in text</summary>
 
 I'm Wallace, a software developer and Information Systems student at the **Federal University of Uberlândia (UFU)**.
 
@@ -22,7 +20,7 @@ I started programming at 17, with Java. Since then, I've worked across frontend 
 
 I've also been playing the piano for over 12 years. Music and programming are two things I keep coming back to: both reward curiosity, practice and attention to detail.
 
-<img src="./assets/piano/about-motion.svg" alt="Animated musical staff connecting code and piano" width="100%">
+</details>
 
 ## My journey
 
