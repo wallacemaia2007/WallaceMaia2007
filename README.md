@@ -1,7 +1,7 @@
 <a href="https://piano-portfolio-three.vercel.app/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/introduction-dark.svg">
-  <img src="./assets/piano/introduction-light.svg" alt="Wallace Maia — Full Stack Developer. My Story — About me. I'm Wallace, a software developer and Information Systems student at the Federal University of Uberlândia (UFU). I started programming at 17, with Java. Since then, I've worked across frontend and backend development, from interfaces and APIs to data modeling, architecture and deployment. My main stack is Java, Spring Boot, Angular and TypeScript. I've also been playing the piano for over 12 years. Music and programming are two things I keep coming back to: both reward curiosity, practice and attention to detail. Click to open the interactive piano portfolio." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/portfolio-dark.svg">
+  <img src="./assets/piano/portfolio-light.svg" alt="Wallace Maia — Full Stack Developer and Pianist. My Story, The Journey, The Instruments, In Progress and The Rhythm: an editorial portfolio of my background, professional experience, technical repertoire, current interests and automatically refreshed public GitHub statistics. Click to open my interactive piano portfolio. A text version follows." width="100%">
 </picture>
 </a>
 
@@ -12,7 +12,9 @@
 </p>
 
 <details>
-<summary>About me in text</summary>
+<summary>Read my portfolio in text</summary>
+
+## My Story
 
 I'm Wallace, a software developer and Information Systems student at the **Federal University of Uberlândia (UFU)**.
 
@@ -20,17 +22,7 @@ I started programming at 17, with Java. Since then, I've worked across frontend 
 
 I've also been playing the piano for over 12 years. Music and programming are two things I keep coming back to: both reward curiosity, practice and attention to detail.
 
-</details>
-
-## My journey
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/journey-dark.svg">
-  <img src="./assets/piano/journey-light.svg" alt="My journey: started programming with Java at 17, Information Systems at UEMG in 2025, frontend development at CroSoften in November 2025, IT support at Prefeitura de Passos in January 2026, and Information Systems at UFU in 2026. Independent full-stack projects throughout this journey." width="100%">
-</picture>
-
-<details>
-<summary>Journey in text</summary>
+## The Journey
 
 - **Age 17 · First lines of code** — started programming with Java.
 - **2025 · Information Systems at UEMG** — began studying Information Systems in Passos.
@@ -39,52 +31,24 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 - **2026 · Information Systems at UFU** — studying computing fundamentals, algorithms and software engineering.
 - **Along the way · Independent Full Stack Development** — built web applications, APIs and management interfaces.
 
-</details>
-
-## Technical repertoire
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/repertoire-dark.svg">
-  <img src="./assets/piano/repertoire-light.svg" alt="Backend: Java, Spring Boot, REST APIs, Security, JPA. Frontend: Angular, TypeScript, React, Next.js, RxJS. Data: PostgreSQL, MySQL, MongoDB. Cloud and tooling: Docker, AWS, Git, CI/CD, Linux." width="100%">
-</picture>
-
-<details>
-<summary>Technical stack in text</summary>
+## The Instruments
 
 - **Backend:** Java, Spring Boot, REST APIs, Spring Security, JPA.
 - **Frontend:** Angular, TypeScript, React, Next.js, RxJS.
 - **Data:** PostgreSQL, MySQL, MongoDB.
 - **Cloud and tooling:** Docker, AWS, Git, CI/CD, Linux.
 
-</details>
-
-## What I'm working on
-
-<img src="./assets/piano/focus-motion.svg" alt="Animated connections between architecture, applications, open source and cloud with AI" width="100%">
+## In Progress
 
 - Exploring software architecture, clean code and automated testing.
 - Building APIs and applications with Java and TypeScript.
 - Experimenting with open-source developer tooling, including my [Git commit suggestion skill](https://github.com/wallacemaia2007/git-commit-suggest-skill).
 - Learning more about cloud infrastructure, DevOps and AI integrations.
 
-## GitHub activity
+## The Rhythm
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/activity-dark.svg">
-  <img src="./assets/piano/activity-light.svg" alt="Coding rhythm: a piano keyboard showing the last 28 days of public GitHub contributions. Each white key represents one day, with gold intensity corresponding to its contribution level." width="100%">
-</picture>
+The piano keyboard represents the last 28 days of public GitHub contributions, one white key per day. Gold intensity follows the contribution level. The profile statistics show public repositories, stars and forks on original public repositories, followers and primary-language distribution. Language shares count original public repositories with a detected language, not code volume or proficiency. The visual data refreshes automatically.
 
-<p align="center"><sub>One key per day · automatically updated from my public contribution calendar.</sub></p>
+*Always learning. One line, one note at a time.*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/stats-dark.svg">
-  <img src="./assets/piano/stats-light.svg" alt="GitHub in numbers: public repositories, stars, forks and followers; language repertoire: primary languages by number of original public repositories." width="100%">
-</picture>
-
-<p align="center">
-  <sub>Public data, refreshed automatically. Language percentages count original public repositories by primary language, not code volume or proficiency.</sub>
-</p>
-
-<img src="./assets/piano/outro-motion.svg" alt="Animated musical flourish" width="100%">
-
-<p align="center"><i>Always learning. One line, one note at a time.</i></p>
+</details>
