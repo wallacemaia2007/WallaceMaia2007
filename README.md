@@ -17,6 +17,8 @@ I started programming at 17, with Java. Since then, I've worked across frontend 
 
 I've also been playing the piano for over 12 years. Music and programming are two things I keep coming back to: both reward curiosity, practice and attention to detail.
 
+<img src="./assets/piano/about-motion.svg" alt="Animated musical staff connecting code and piano" width="100%">
+
 ## My journey
 
 <picture>
@@ -55,6 +57,8 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 
 ## What I'm working on
 
+<img src="./assets/piano/focus-motion.svg" alt="Animated connections between architecture, applications, open source and cloud with AI" width="100%">
+
 - Exploring software architecture, clean code and automated testing.
 - Building APIs and applications with Java and TypeScript.
 - Experimenting with open-source developer tooling, including my [Git commit suggestion skill](https://github.com/wallacemaia2007/git-commit-suggest-skill).
@@ -84,6 +88,6 @@ I've also been playing the piano for over 12 years. Music and programming are tw
   <sub>Language statistics reflect repository code, not proficiency.</sub>
 </p>
 
----
+<img src="./assets/piano/outro-motion.svg" alt="Animated musical flourish" width="100%">
 
 <p align="center"><i>Always learning. One line, one note at a time.</i></p>
