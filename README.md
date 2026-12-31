@@ -1,4 +1,4 @@
-<a href="https://piano-portfolio-three.vercel.app/">
+<a href="https://piano-portfolio-three.vercel.app/" target="_blank" rel="noopener noreferrer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/portfolio-dark.svg">
   <img src="./assets/piano/portfolio-light.svg" alt="Wallace Maia — Full Stack Developer and Pianist. My Story, The Journey, The Instruments, In Progress and The Rhythm: an editorial portfolio of my background, professional experience, technical repertoire, current interests and automatically refreshed public GitHub statistics. Click to open my interactive piano portfolio. A text version follows." width="100%">
@@ -6,10 +6,11 @@
 </a>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/wallacemaia-dev/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://port.maiawall.com">Personal portfolio</a> &nbsp;·&nbsp;
-  Minas Gerais, Brazil
+  <a href="https://www.linkedin.com/in/wallacemaia-dev/" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-linkedin.svg" alt="LinkedIn" width="116" height="38"></a>
+  &nbsp;
+  <a href="https://port.maiawall.com" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/link-portfolio.svg" alt="Personal portfolio" width="173" height="38"></a>
 </p>
+<p align="center"><sub>Uberlândia, MG, Brazil</sub></p>
 
 <details>
 <summary>Read my portfolio in text</summary>
@@ -42,7 +43,7 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 
 - Exploring software architecture, clean code and automated testing.
 - Building APIs and applications with Java and TypeScript.
-- Experimenting with open-source developer tooling, including my [Git commit suggestion skill](https://github.com/wallacemaia2007/git-commit-suggest-skill).
+- Experimenting with open-source developer tooling, including my <a href="https://github.com/wallacemaia2007/git-commit-suggest-skill" target="_blank" rel="noopener noreferrer">Git commit suggestion skill</a>.
 - Learning more about cloud infrastructure, DevOps and AI integrations.
 
 ## The Rhythm
