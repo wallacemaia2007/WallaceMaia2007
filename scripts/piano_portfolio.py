@@ -93,50 +93,6 @@ def story(y, c, original):
     return "".join(parts), top+h+8
 
 
-def score_playhead(x, y, width, c, index):
-    """A different measure lights up in sequence, as a score playhead."""
-    delay = round(index*1.55, 2)
-    duration = 9.3
-    phase = f'keyTimes="0;.025;.055;.135;.165;1" dur="{duration}s" begin="{delay}s" repeatCount="indefinite"'
-    return (
-        static_staff(x, y, width, c)
-        + note(x+width*.52, y+5+(index%3)*5, c, .93)
-        + f'<g class="motion" opacity="0" fill="{c["gold"]}">'
-        + f'<animate attributeName="opacity" values="0;.55;.9;.9;0;0" {phase}/>'
-        + f'<animateTransform attributeName="transform" type="translate" values="{x} {y};{x} {y};{x+width*.24} {y};{x+width*.8} {y};{x+width} {y};{x+width} {y}" {phase}/>'
-        + f'<path d="M0 -5v30" stroke="{c["gold"]}" stroke-width="1.6"/><circle cy="-5" r="2.4"/></g>'
-    )
-
-
-def measure_wash(x, y, width, height, c, index):
-    """Low-contrast emphasis, underneath the text so it stays readable."""
-    delay = round(index*1.55, 2)
-    return (
-        f'<rect class="motion" x="{x}" y="{y}" width="{width}" height="{height}" fill="{c["gold"]}" opacity="0">'
-        f'<animate attributeName="opacity" values="0;.08;.08;0;0" keyTimes="0;.035;.13;.165;1" dur="9.3s" begin="{delay}s" repeatCount="indefinite"/></rect>'
-    )
-
-
-def chord_wave(x, y, c, index):
-    """A small, abstract animated bar ensemble beneath each technology group."""
-    heights = (5, 11, 17, 10, 7, 15, 20, 13, 8, 14, 6, 10)
-    parts = [f'<path d="M{x} {y+1}h176" stroke="{c["gold"]}" stroke-width=".8" opacity=".25"/>']
-    for j, h in enumerate(heights):
-        pos = x+j*15
-        delay = round(index*.55+j*.11, 2)
-        peak = 5+(j*7+index*3)%17
-        parts.append(f'<rect x="{pos}" y="{y-h}" width="6" height="{h}" rx="1" fill="{c["gold"]}" opacity=".26"/>')
-        # Animate alternate bars only: the whole long SVG stays lightweight.
-        if j % 2 == 0:
-            ratio = round(peak/h, 3)
-            parts.append(
-                f'<g transform="translate({pos} {y})"><rect class="motion" x="0" y="{-h}" width="6" height="{h}" rx="1" fill="{c["gold"]}" opacity="0">'
-                f'<animateTransform attributeName="transform" type="scale" values="1 1;1 1;1 {ratio};1 1;1 1" keyTimes="0;.1;.30;.56;1" dur="4.5s" begin="{delay}s" repeatCount="indefinite"/>'
-                f'<animate attributeName="opacity" values="0;0;.8;.2;0" keyTimes="0;.1;.30;.56;1" dur="4.5s" begin="{delay}s" repeatCount="indefinite"/></rect></g>'
-            )
-    return "".join(parts)
-
-
 DIAGRAMS = [
     ("M0 11H27V3H48V11H72V19H93V11H125", [(27, 3), (72, 19), (125, 11)]),
     ("M0 11H24L35 2L48 20L60 11H93L105 2L125 11", [(0, 11), (60, 11), (125, 11)]),
@@ -181,55 +137,158 @@ def closing_motion(x, y, width, c):
             + ink(x, y+10, width, c, .3))
 
 
+# Each milestone is a measure of a two-system, left-to-right visual score.
 JOURNEY = [
-    ("AGE 17", "First lines of code", ["Started programming with Java."]),
-    ("2025", "UEMG · Information Systems", ["Began studying Information Systems in Passos."]),
-    ("NOV 2025", "CroSoften · Frontend Developer", ["Worked with Angular, authentication, role-based access,", "dashboards and administrative interfaces."]),
-    ("JAN 2026", "Prefeitura de Passos · IT Support Intern", ["Gained hands-on experience with technical support,", "troubleshooting and IT operations."]),
-    ("2026", "UFU · Information Systems", ["Studying computing fundamentals, algorithms", "and software engineering."]),
-    ("ALONG THE WAY", "Independent Full Stack Development", ["Built web applications, APIs and management interfaces."]),
+    ("AGE 17", ["First lines of code"], ["Started programming", "with Java."]),
+    ("2025", ["Information Systems", "at UEMG"], ["Began studying Information", "Systems in Passos."]),
+    ("NOV 2025", ["Frontend Developer", "at CroSoften"], ["Angular, authentication,", "role-based access, dashboards", "and administrative interfaces."]),
+    ("JAN 2026", ["IT Support Intern", "Prefeitura de Passos"], ["Hands-on technical support,", "troubleshooting and", "IT operations."]),
+    ("2026", ["Information Systems", "at UFU"], ["Computing fundamentals,", "algorithms and software", "engineering."]),
+    ("ALONG THE WAY", ["Independent Full Stack", "Development"], ["Built web applications, APIs", "and management interfaces."]),
 ]
+
+
+def score_system(x, y, width, c, system):
+    """One system of the career score, with three annotated milestone measures."""
+    gold, rule, fg, muted = c["gold"], c["rule"], c["fg"], c["muted"]
+    mw = width/3
+    sy = y+62
+    parts = []
+    # One shared staff rather than miniature staffs attached to text rows.
+    for i in range(5):
+        line_y = sy+i*10
+        parts.append(f'<path d="M{x} {line_y}H{x+width}" stroke="{gold}" stroke-width="1" stroke-opacity=".42"/>')
+    for i in range(4):
+        bx = x+i*mw
+        parts.append(f'<path d="M{bx} {sy-1}v42" stroke="{gold}" stroke-width="{1.6 if i in (0,3) else .85}" opacity=".65"/>')
+    # Double bar marks the end of the system and implies the change of line.
+    parts.append(f'<path d="M{x+width-6} {sy-1}v42" stroke="{gold}" stroke-width="1" opacity=".5"/>')
+    pivots = (2, 1, 3, 1, 3, 2)
+    for k in range(3):
+        i = system*3+k
+        period, title, details = JOURNEY[i]
+        start = x+k*mw
+        cx = start+mw/2
+        ny = sy+pivots[i]*10
+        parts.append(txt(cx, y+31, period, gold, 17.5, font_weight="700", text_anchor="middle", letter_spacing=".8"))
+        # Abstract musical note as the visual milestone; a small non-musical pulse indicates progress.
+        parts.append(f'<circle cx="{cx}" cy="{ny}" r="17" fill="{c["paper"]}" opacity=".88"/>')
+        parts.append(note(cx, ny, c, 1.75))
+        delay = round(i*2.0+.5, 2)
+        parts.append(
+            f'<circle class="motion" cx="{cx}" cy="{ny}" r="13" stroke="{gold}" fill="none" stroke-width="1.4" opacity="0">'
+            f'<animate attributeName="r" values="13;13;25;25" keyTimes="0;.025;.14;1" dur="12s" begin="{delay}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;.66;0;0" keyTimes="0;.025;.14;1" dur="12s" begin="{delay}s" repeatCount="indefinite"/></circle>'
+        )
+        # An unobtrusive connector carries the note down into its annotation.
+        parts.append(f'<path d="M{cx} {sy+42}v18" stroke="{rule}" stroke-width="1" stroke-dasharray="2 4"/>')
+        parts.append(f'<path d="M{cx-10} {sy+60}h20" stroke="{gold}" opacity=".55" stroke-width="1"/>')
+        # Center the date and note; editorial labels below are consistently left-aligned.
+        colx = start+13
+        for j, line in enumerate(title):
+            size = 26 if len(line)<23 else 25
+            parts.append(txt(colx, y+156+j*29, line, fg, size, SERIF))
+        for j, line in enumerate(details):
+            parts.append(txt(colx, y+224+j*24, line, muted, 19.5))
+        if k<2:
+            parts.append(f'<path d="M{start+mw} {y+145}v126" stroke="{rule}" stroke-width=".8" opacity=".70"/>')
+    # Sweep the shared score one system at a time. Static note labels always stay readable.
+    delay = system*6
+    parts.append(
+        f'<g class="motion" opacity="0" fill="{gold}">'
+        f'<animateTransform attributeName="transform" type="translate" values="{x} {sy};{x+width} {sy};{x+width} {sy}" keyTimes="0;.49;1" dur="12s" begin="{delay}s" repeatCount="indefinite"/>'
+        f'<animate attributeName="opacity" values="0;.82;.82;0;0" keyTimes="0;.035;.46;.50;1" dur="12s" begin="{delay}s" repeatCount="indefinite"/>'
+        f'<path d="M0 -9v59" stroke="{gold}" stroke-width="1.8"/><circle cy="-9" r="3"/></g>'
+    )
+    return "".join(parts)
 
 
 def journey(y, c):
     parts = [chapter(y, "The Journey", "Education & professional experience", c, 98)]
     top = y+CHAPTER_HEIGHT
-    h = 746
+    h = 632
     parts.append(panel(top, h, c))
-    for i, (period, title, lines) in enumerate(JOURNEY):
-        row = top+33+i*113
-        parts.append(measure_wash(38, row+8, 884, 95, c, i))
-        parts.append(txt(52, row+26, period, c["gold"], 16, font_weight="700", letter_spacing="1.2"))
-        parts.append(score_playhead(52, row+45, 169, c, i))
-        parts.append(txt(256, row+33, title, c["fg"], 30, SERIF))
-        for j, line in enumerate(lines):
-            parts.append(txt(258, row+65+j*27, line, c["muted"], 21))
-        if i < len(JOURNEY)-1:
-            parts.append(f'<path d="M52 {row+103}H908" stroke="{c["rule"]}" stroke-width=".8"/>')
+    for system in range(2):
+        sy = top+23+system*301
+        parts.append(score_system(48, sy, 864, c, system))
+    parts.append(f'<path d="M48 {top+313}H912" stroke="{c["rule"]}" stroke-width=".7" opacity=".5"/>')
     return "".join(parts), top+h+8
 
 
+# Real technology labels, each presented as a key in its instrument family.
 TECH = [
-    ("Backend", ["Java · Spring Boot · REST APIs", "Spring Security · JPA"]),
-    ("Frontend", ["Angular · TypeScript · React", "Next.js · RxJS"]),
-    ("Data", ["PostgreSQL · MySQL · MongoDB"]),
-    ("Cloud & tooling", ["Docker · AWS · Git · CI/CD · Linux"]),
+    ("Backend", [("Java",), ("Spring", "Boot"), ("REST", "APIs"), ("Spring", "Security"), ("JPA",)]),
+    ("Frontend", [("Angular",), ("TypeScript",), ("React",), ("Next.js",), ("RxJS",)]),
+    ("Data", [("PostgreSQL",), ("MySQL",), ("MongoDB",)]),
+    ("Cloud & tooling", [("Docker",), ("AWS",), ("Git",), ("CI/CD",), ("Linux",)]),
 ]
+
+
+def key_palette(c):
+    if c["bg"] == "#E8E0D0":
+        return {"key": "#FCF9F1", "edge": "#CFC5B3", "front": "#DED5C4", "black": "#282620", "black_edge": "#454038", "text": "#29251F"}
+    return {"key": "#39342D", "edge": "#5B5143", "front": "#2B2722", "black": "#171513", "black_edge": "#302B26", "text": "#F2EADE"}
+
+
+def instrument_glyph(x, y, c, index):
+    """Small, line-drawn icons identifying the four different instrument families."""
+    shapes = (
+        '<rect x="0" y="1" width="30" height="8" rx="2"/><rect x="0" y="12" width="30" height="8" rx="2"/><rect x="0" y="23" width="30" height="8" rx="2"/><path d="M5 5h2M5 16h2M5 27h2M12 5h12M12 16h12M12 27h12"/>',
+        '<rect x="0" y="1" width="33" height="30" rx="2"/><path d="M0 8h33M6 5h1M11 5h1M12 13l-5 6 5 6M21 13l5 6-5 6M18 13l-3 12"/>',
+        '<ellipse cx="16" cy="6" rx="15" ry="5"/><path d="M1 6v21c0 7 30 7 30 0V6M1 16c0 7 30 7 30 0M1 24c0 7 30 7 30 0"/>',
+        '<path d="M8 19a6 6 0 0 1 1-12 9 9 0 0 1 16 0 6 6 0 0 1 1 12H8M16 19v8M5 27h22M5 27v4M27 27v4"/><circle cx="5" cy="33" r="1.8"/><circle cx="27" cy="33" r="1.8"/>',
+    )
+    return f'<g transform="translate({x} {y})" fill="none" stroke="{c["gold"]}" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" opacity=".8">{shapes[index]}</g>'
+
+
+def mini_keyboard(x, y, width, labels, c, family):
+    """An editorial mini keyboard: individual technologies are named on the white keys."""
+    pal = key_palette(c)
+    n = len(labels)
+    kw = width/n
+    parts = [f'<rect x="{x-2}" y="{y-4}" width="{width+4}" height="128" rx="4" fill="{pal["black"]}"/>']
+    for i, lines in enumerate(labels):
+        sx = x+i*kw
+        kx = sx+1
+        w = kw-2
+        parts.append(f'<rect x="{kx}" y="{y}" width="{w}" height="117" rx="3" fill="{pal["front"]}" stroke="{pal["edge"]}" stroke-width=".7"/>')
+        parts.append(f'<rect x="{kx}" y="{y}" width="{w}" height="107" rx="2" fill="{pal["key"]}" stroke="{pal["edge"]}" stroke-width=".85"/>')
+        # Warm key strikes, staggered across the instrument; labels remain unchanged.
+        delay = round(family*.95+i*.48,2)
+        parts.append(
+            f'<rect class="motion" x="{kx+1}" y="{y+1}" width="{w-2}" height="105" rx="2" fill="{c["gold"]}" opacity="0">'
+            f'<animate attributeName="opacity" values="0;0;.38;.14;0;0" keyTimes="0;.035;.105;.18;.29;1" dur="7.5s" begin="{delay}s" repeatCount="indefinite"/></rect>'
+        )
+        size = 17.5 if n==5 else 20
+        if max(map(len,lines))>=10 and n==5:
+            size=15.5
+        for j, line in enumerate(lines):
+            baseline = y+83 + (j*19 if len(lines)>1 else 9)
+            parts.append(txt(sx+kw/2, baseline, line, pal["text"], size, text_anchor="middle", font_weight="600"))
+    # Raised black keys are decorative, not additional technology labels.
+    for i in range(n-1):
+        if i%7 not in (0, 1, 3, 4, 5):
+            continue
+        bx=x+(i+1)*kw
+        bw=min(kw*.46, 32)
+        parts.append(f'<rect x="{bx-bw/2}" y="{y-1}" width="{bw}" height="56" rx="3" fill="{pal["black_edge"]}"/>')
+        parts.append(f'<rect x="{bx-bw/2+1.5}" y="{y-1}" width="{bw-3}" height="51" rx="2" fill="{pal["black"]}"/>')
+        parts.append(f'<path d="M{bx-bw/2+4} {y+47}h{bw-8}" stroke="{pal["black_edge"]}" stroke-width="1.1" opacity=".8"/>')
+    return "".join(parts)
 
 
 def instruments(y, c):
     parts = [chapter(y, "The Instruments", "Technical repertoire", c, 90)]
     top = y+CHAPTER_HEIGHT
-    h = 464
+    h = 460
     parts.append(panel(top, h, c))
-    for i, (name, lines) in enumerate(TECH):
-        row = top+25+i*106
-        parts.append(txt(52, row+42, name, c["fg"], 33, SERIF))
-        for j, line in enumerate(lines):
-            parts.append(txt(320, row+34+j*30, line, c["fg"], 24))
-        parts.append(chord_wave(52, row+77, c, i))
-        if i < len(TECH)-1:
-            parts.append(f'<path d="M52 {row+93}H908" stroke="{c["rule"]}" stroke-width=".8"/>')
+    parts.append(f'<path d="M480 {top+30}V{top+h-30} M52 {top+230}H908" stroke="{c["rule"]}" stroke-width=".8" opacity=".7"/>')
+    for i, (name, labels) in enumerate(TECH):
+        x = 52+(i%2)*444
+        row=top+24+(i//2)*231
+        parts.append(txt(x, row+34, name, c["fg"], 33, SERIF))
+        parts.append(instrument_glyph(x+381, row+5, c, i))
+        parts.append(mini_keyboard(x, row+62, 412, labels, c, i))
     return "".join(parts), top+h+8
 
 
