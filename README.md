@@ -50,6 +50,13 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 
 ## GitHub activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/activity-dark.svg">
+  <img src="./assets/piano/activity-light.svg" alt="Coding rhythm: a piano keyboard showing the last 28 days of public GitHub contributions. Each white key represents one day, with gold intensity corresponding to its contribution level." width="100%">
+</picture>
+
+<p align="center"><sub>One key per day · automatically updated from my public contribution calendar.</sub></p>
+
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=wallacemaia2007&amp;show_icons=true&amp;hide_border=true&amp;bg_color=181715&amp;title_color=D5B584&amp;text_color=F7F1E5&amp;icon_color=D5B584">
