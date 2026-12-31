@@ -19,10 +19,22 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 
 ## My journey
 
-- **Frontend Developer · CroSoften** — worked with Angular, authentication, role-based access, dashboards and administrative interfaces.
-- **IT Support Intern · Prefeitura de Passos** — gained hands-on experience with technical support, troubleshooting and IT operations.
-- **Full Stack Development** — built web applications, APIs and management interfaces in independent projects.
-- **Information Systems · UFU** — studying computing fundamentals, algorithms and software engineering.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/journey-dark.svg">
+  <img src="./assets/piano/journey-light.svg" alt="My journey: started programming with Java at 17, Information Systems at UEMG in 2025, frontend development at CroSoften in November 2025, IT support at Prefeitura de Passos in January 2026, and Information Systems at UFU in 2026. Independent full-stack projects throughout this journey." width="100%">
+</picture>
+
+<details>
+<summary>Journey in text</summary>
+
+- **Age 17 · First lines of code** — started programming with Java.
+- **2025 · Information Systems at UEMG** — began studying Information Systems in Passos.
+- **November 2025 · Frontend Developer at CroSoften** — worked with Angular, authentication, role-based access, dashboards and administrative interfaces.
+- **January 2026 · IT Support Intern at Prefeitura de Passos** — gained hands-on experience with technical support, troubleshooting and IT operations.
+- **2026 · Information Systems at UFU** — studying computing fundamentals, algorithms and software engineering.
+- **Along the way · Independent Full Stack Development** — built web applications, APIs and management interfaces.
+
+</details>
 
 ## Technical repertoire
 
