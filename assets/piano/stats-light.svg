@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" aria-labelledby="title desc">
+<title id="title">Public GitHub statistics and language repertoire</title>
+<desc id="desc">Public repositories: 33; Stars received: 4; Forks received: 0; Followers: 13. Primary languages in original public repositories with a detected language: Java: 13 repositories, HTML: 5 repositories, TypeScript: 5 repositories, JavaScript: 3 repositories, Other: 2 repositories</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<rect x="10.5" y="10.5" width="459" height="289" rx="13" fill="#F7F3EA" stroke="#D8CDBD"/>
+<rect x="490.5" y="10.5" width="459" height="289" rx="13" fill="#F7F3EA" stroke="#D8CDBD"/>
+<text x="33" y="48" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="30">GitHub in numbers</text>
+<text x="34" y="70" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">Public profile · stars and forks on original repos</text>
+<g transform="translate(31 87)"><rect x=".5" y=".5" width="200" height="87" rx="8" fill="#FDFBF6" stroke="#D8CDBD" stroke-width=".7"/>
+<text x="13" y="40" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="37">33</text>
+<text x="14" y="63" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="13.5">Public repositories</text>
+<path d="M145 69H187 M145 74H187 M145 79H187" stroke="#D8CDBD" stroke-width=".6"/>
+<g class="motion" fill="#94724B" opacity="0"><animateMotion path="M148 74H184" dur="4.8s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="4.8s" begin="0.0s" repeatCount="indefinite"/><ellipse rx="3.9" ry="2.6" transform="rotate(-16)"/><path d="M3 -1v-10" fill="none" stroke="#94724B" stroke-width="1.2"/></g></g>
+<g transform="translate(244 87)"><rect x=".5" y=".5" width="200" height="87" rx="8" fill="#FDFBF6" stroke="#D8CDBD" stroke-width=".7"/>
+<text x="13" y="40" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="37">4</text>
+<text x="14" y="63" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="13.5">Stars received</text>
+<path d="M145 69H187 M145 74H187 M145 79H187" stroke="#D8CDBD" stroke-width=".6"/>
+<g class="motion" fill="#94724B" opacity="0"><animateMotion path="M148 74H184" dur="4.8s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="4.8s" begin="0.7s" repeatCount="indefinite"/><ellipse rx="3.9" ry="2.6" transform="rotate(-16)"/><path d="M3 -1v-10" fill="none" stroke="#94724B" stroke-width="1.2"/></g></g>
+<g transform="translate(31 188)"><rect x=".5" y=".5" width="200" height="87" rx="8" fill="#FDFBF6" stroke="#D8CDBD" stroke-width=".7"/>
+<text x="13" y="40" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="37">0</text>
+<text x="14" y="63" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="13.5">Forks received</text>
+<path d="M145 69H187 M145 74H187 M145 79H187" stroke="#D8CDBD" stroke-width=".6"/>
+<g class="motion" fill="#94724B" opacity="0"><animateMotion path="M148 74H184" dur="4.8s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="4.8s" begin="1.4s" repeatCount="indefinite"/><ellipse rx="3.9" ry="2.6" transform="rotate(-16)"/><path d="M3 -1v-10" fill="none" stroke="#94724B" stroke-width="1.2"/></g></g>
+<g transform="translate(244 188)"><rect x=".5" y=".5" width="200" height="87" rx="8" fill="#FDFBF6" stroke="#D8CDBD" stroke-width=".7"/>
+<text x="13" y="40" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="37">13</text>
+<text x="14" y="63" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="13.5">Followers</text>
+<path d="M145 69H187 M145 74H187 M145 79H187" stroke="#D8CDBD" stroke-width=".6"/>
+<g class="motion" fill="#94724B" opacity="0"><animateMotion path="M148 74H184" dur="4.8s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.15;.85;1" dur="4.8s" begin="2.1s" repeatCount="indefinite"/><ellipse rx="3.9" ry="2.6" transform="rotate(-16)"/><path d="M3 -1v-10" fill="none" stroke="#94724B" stroke-width="1.2"/></g></g>
+<text x="513" y="48" fill="#24231F" font-family="Georgia,Times New Roman,serif" font-size="30">Language repertoire</text>
+<text x="514" y="70" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">Primary language · 28 original repos</text>
+<text x="514" y="95" fill="#24231F" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="bold">Java</text>
+<text x="922" y="95" text-anchor="end" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">13 · 46%</text>
+<rect x="514" y="103" width="407" height="8" rx="4" fill="#E6DED0"/>
+<rect x="514" y="103" width="188.96" height="8" rx="4" fill="#B58C52"/>
+<rect class="motion" x="514" y="103" width="0" height="8" rx="4" fill="#F0DCAF" opacity="0"><animate attributeName="width" values="0;188.96;188.96;0" keyTimes="0;.22;.45;1" dur="5.8s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.65;0;0" keyTimes="0;.15;.5;1" dur="5.8s" begin="0.00s" repeatCount="indefinite"/></rect>
+<text x="514" y="133" fill="#24231F" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="bold">HTML</text>
+<text x="922" y="133" text-anchor="end" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">5 · 18%</text>
+<rect x="514" y="141" width="407" height="8" rx="4" fill="#E6DED0"/>
+<rect x="514" y="141" width="72.68" height="8" rx="4" fill="#B58C52"/>
+<rect class="motion" x="514" y="141" width="0" height="8" rx="4" fill="#F0DCAF" opacity="0"><animate attributeName="width" values="0;72.68;72.68;0" keyTimes="0;.22;.45;1" dur="5.8s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.65;0;0" keyTimes="0;.15;.5;1" dur="5.8s" begin="0.45s" repeatCount="indefinite"/></rect>
+<text x="514" y="171" fill="#24231F" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="bold">TypeScript</text>
+<text x="922" y="171" text-anchor="end" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">5 · 18%</text>
+<rect x="514" y="179" width="407" height="8" rx="4" fill="#E6DED0"/>
+<rect x="514" y="179" width="72.68" height="8" rx="4" fill="#B58C52"/>
+<rect class="motion" x="514" y="179" width="0" height="8" rx="4" fill="#F0DCAF" opacity="0"><animate attributeName="width" values="0;72.68;72.68;0" keyTimes="0;.22;.45;1" dur="5.8s" begin="0.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.65;0;0" keyTimes="0;.15;.5;1" dur="5.8s" begin="0.90s" repeatCount="indefinite"/></rect>
+<text x="514" y="209" fill="#24231F" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="bold">JavaScript</text>
+<text x="922" y="209" text-anchor="end" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">3 · 11%</text>
+<rect x="514" y="217" width="407" height="8" rx="4" fill="#E6DED0"/>
+<rect x="514" y="217" width="43.61" height="8" rx="4" fill="#B58C52"/>
+<rect class="motion" x="514" y="217" width="0" height="8" rx="4" fill="#F0DCAF" opacity="0"><animate attributeName="width" values="0;43.61;43.61;0" keyTimes="0;.22;.45;1" dur="5.8s" begin="1.35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.65;0;0" keyTimes="0;.15;.5;1" dur="5.8s" begin="1.35s" repeatCount="indefinite"/></rect>
+<text x="514" y="247" fill="#24231F" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="bold">Other</text>
+<text x="922" y="247" text-anchor="end" fill="#655D54" font-family="Arial,Helvetica,sans-serif" font-size="14">2 · 7%</text>
+<rect x="514" y="255" width="407" height="8" rx="4" fill="#E6DED0"/>
+<rect x="514" y="255" width="29.07" height="8" rx="4" fill="#B58C52"/>
+<rect class="motion" x="514" y="255" width="0" height="8" rx="4" fill="#F0DCAF" opacity="0"><animate attributeName="width" values="0;29.07;29.07;0" keyTimes="0;.22;.45;1" dur="5.8s" begin="1.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.65;0;0" keyTimes="0;.15;.5;1" dur="5.8s" begin="1.80s" repeatCount="indefinite"/></rect>
+</svg>
