@@ -73,19 +73,13 @@ I've also been playing the piano for over 12 years. Music and programming are tw
 
 <p align="center"><sub>One key per day · automatically updated from my public contribution calendar.</sub></p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=wallacemaia2007&amp;show_icons=true&amp;hide_border=true&amp;bg_color=181715&amp;title_color=D5B584&amp;text_color=F7F1E5&amp;icon_color=D5B584">
-    <img alt="GitHub activity statistics" height="165" src="https://github-readme-stats.vercel.app/api?username=wallacemaia2007&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F7F3EA&amp;title_color=94724B&amp;text_color=24231F&amp;icon_color=94724B">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=wallacemaia2007&amp;layout=compact&amp;hide_border=true&amp;bg_color=181715&amp;title_color=D5B584&amp;text_color=F7F1E5">
-    <img alt="Languages used in public repositories" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wallacemaia2007&amp;layout=compact&amp;hide_border=true&amp;bg_color=F7F3EA&amp;title_color=94724B&amp;text_color=24231F">
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/stats-dark.svg">
+  <img src="./assets/piano/stats-light.svg" alt="GitHub in numbers: public repositories, stars, forks and followers; language repertoire: primary languages by number of original public repositories." width="100%">
+</picture>
 
 <p align="center">
-  <sub>Language statistics reflect repository code, not proficiency.</sub>
+  <sub>Public data, refreshed automatically. Language percentages count original public repositories by primary language, not code volume or proficiency.</sub>
 </p>
 
 <img src="./assets/piano/outro-motion.svg" alt="Animated musical flourish" width="100%">
