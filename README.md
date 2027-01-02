@@ -1,10 +1,3 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/wallacemaia-dev/" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/contact-linkedin.svg" alt="LinkedIn" width="154" height="40"></a>&nbsp;&nbsp;
-  <a href="https://port.maiawall.com" target="_blank" rel="noopener noreferrer"><img src="./assets/piano/contact-portfolio.svg" alt="Personal portfolio" width="154" height="40"></a>
-  <br>
-  Uberlândia, MG, Brazil
-</p>
-
 <a href="https://port.maiawall.com/" target="_blank" rel="noopener noreferrer">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/piano/portfolio-dark.svg">
